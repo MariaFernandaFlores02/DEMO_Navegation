@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Demo</string>
+
+
+    <string name="Image_description">Imagen principal</string>
+
+    <string name="message">Bienvenido a mi aplicación</string>
+
+    <string name="author">Autor: María Fernanda</string>
+
+    <string name="message2">Zade Meadows es un hombre misterioso, intenso y con una presencia que impone respeto desde el primer momento. Se caracteriza por su personalidad fuerte, su mirada penetrante y su forma dominante de enfrentar el mundo. Es alguien que no teme tomar decisiones difíciles y que siempre mantiene el control de las situaciones que lo rodean. Su inteligencia estratégica y su capacidad para analizar cada detalle lo convierten en una persona extremadamente observadora y calculadora.
+
+A pesar de su apariencia fría y reservada, Zade posee un fuerte sentido de protección hacia las personas que considera importantes en su vida. Puede parecer distante o incluso intimidante, pero detrás de esa fachada existe una determinación profunda por defender aquello en lo que cree. Es una persona que rara vez muestra debilidad y que está acostumbrado a enfrentarse a situaciones complicadas con valentía y firmeza.
+
+Su carácter está marcado por una mezcla de disciplina, intensidad emocional y una visión clara de sus objetivos. Zade no se deja influenciar fácilmente por los demás y prefiere seguir su propio camino, incluso si eso significa ir en contra de lo que otros esperan. Esta combinación de misterio, seguridad y determinación hace que su personalidad sea compleja y fascinante, convirtiéndolo en un personaje que destaca por su fuerza de carácter y su forma única de ver el mundo.</string>
+</resources>
